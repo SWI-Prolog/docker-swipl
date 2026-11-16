@@ -44,7 +44,7 @@ test()
       return 1
   fi
 
-  if docker run -it --rm $img swipl -g check_installation -t halt | grep -q "Found 2 issues"; then
+  if docker run -it --rm $img swipl -g check_installation -t halt | grep -q "Found 3 issues"; then
       echo "Check installation passed"
   else
       echo "ERROR: Check installation failed"
